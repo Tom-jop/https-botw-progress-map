@@ -1,0 +1,1 @@
+window.BOTW_CONFIG={mapImageUrl:'assets/map.jpg',imageWidth:4096,imageHeight:3072,storageKey:'botw_progress_v1'};

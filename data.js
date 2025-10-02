@@ -1,0 +1,1 @@
+window.BOTW_DATA={"shrines": [{"id": "sh_001", "type": "shrine", "name": "祠A", "x": 2000, "y": 1500}], "towers": [{"id": "tw_001", "type": "tower", "name": "塔A", "x": 2400, "y": 1900}], "koroks": [{"id": "ko_001", "type": "korok", "name": "コログA", "x": 1800, "y": 1400}]};

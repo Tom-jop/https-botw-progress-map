@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ブレワイ進捗マップ</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header>
+    <h1>ブレワイ進捗マップ</h1>
+    <div class="controls">
+      <div class="group">
+        <label><input type="checkbox" class="filter" data-type="shrine" checked> 祠</label>
+        <label><input type="checkbox" class="filter" data-type="tower" checked> 塔</label>
+        <label><input type="checkbox" class="filter" data-type="korok" checked> コログ</label>
+      </div>
+      <div class="group">
+        <button id="exportBtn">エクスポート</button>
+        <label class="import-label">インポート
+          <input type="file" id="importInput" accept="application/json">
+        </label>
+        <button id="resetBtn">進捗リセット</button>
+      </div>
+      <div id="progress"></div>
+    </div>
+  </header>
+  <div id="map"></div>
+  <footer>
+    <details>
+      <summary>使い方</summary>
+      <ul>
+        <li>マーカーをクリックで達成/未達切り替え（ローカル保存）。</li>
+        <li>カテゴリ表示のON/OFF。</li>
+        <li>エクスポート/インポートで別端末に引き継ぎ。</li>
+      </ul>
+    </details>
+  </footer>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="./config.js"></script>
+  <script src="./data.js"></script>
+  <script src="./app_offline.js"></script>
+</body>
+</html>

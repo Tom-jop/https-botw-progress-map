@@ -1,0 +1,2 @@
+html,body{height:100%;margin:0;font-family:sans-serif}#map{height:calc(100% - 140px)}header{padding:8px;background:#111;color:#fff}
+.marker-done{filter:grayscale(100%);opacity:.6}
